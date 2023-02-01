@@ -82,6 +82,9 @@ Contoh proses visualisasi data
 ### **Grafik Radar**
 ![image](https://user-images.githubusercontent.com/63007054/216002799-5bfe1b66-fb57-4833-b988-0b3ce94f91f2.png)
 
+## Ringkasan Memilih Grafik
+[Panduan ringkas memilih grafik](https://drive.google.com/file/d/1TATEuODSiqDIOquIxLE0wtbSv4H0ZNHA/view?usp=share_link)
+
 ##  Guided Visualizations for Charts and Graphs
 ![image](https://user-images.githubusercontent.com/63007054/216003337-013ea8c9-409f-432f-801e-14ecdfd20e4a.png)
 
