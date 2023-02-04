@@ -42,11 +42,11 @@ Sebelum memulai menyusun query SQL dan membuat Analisa dari hasil query, hal per
 
 Query:
 
-![DQLab 18_02 (2)](https://user-images.githubusercontent.com/63007054/216514585-cfdcc291-a097-4af9-adce-907dfe2e68ee.JPG)
+![image](https://user-images.githubusercontent.com/63007054/216514585-cfdcc291-a097-4af9-adce-907dfe2e68ee.JPG)
 
 Hasilnya sebagai berikut:
 
-![image](https://user-images.githubusercontent.com/63007054/216513249-7cef577c-6586-4d27-8852-917ec04a513f.png)
+![image](https://user-images.githubusercontent.com/63007054/216756732-eb8d9336-a6e0-4caa-9f1d-fab1d220651f.png)
 
 
 ## Bagaimana Pertumbuhan Penjualan Saat Ini
