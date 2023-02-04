@@ -8,7 +8,7 @@ Sebagai seorang data analyst, kamu dimintai untuk menyediakan data dan analisa m
 
 Adapun hal yang akan direview adalah:
 1. Bagaimana pertumbuhan penjualan saat ini?
-2. Apakah jumlah customers xyz.com semakin bertambah ?
+2. Apakah jumlah customers xyz.com semakin bertambah?
 3. Dan seberapa banyak customers tersebut yang sudah melakukan transaksi?
 4. Category produk apa saja yang paling banyak dibeli oleh customers?
 5. Seberapa banyak customers yang tetap aktif bertransaksi?
@@ -27,17 +27,18 @@ Langkah yang akan dilakukan:
 
 ### Tabel yang Digunakan
 Tabel yang akan digunakan pada project kali ini adalah sebagai berikut:
-* Tabel orders_1 : Berisi data terkait transaksi penjualan periode quarter 1 (Jan – Mar 2004)
+* Tabel Orders_1 : Berisi data terkait transaksi penjualan periode quarter 1 (Jan – Mar 2004)
 * Tabel Orders_2 : Berisi data terkait transaksi penjualan periode quarter 2 (Apr – Jun 2004)
 * Tabel Customer : Berisi data profil customer yang mendaftar menjadi customer xyz.com
 
 ![image](https://user-images.githubusercontent.com/63007054/216513093-617c8bc9-2814-4423-84ce-b6d13b716680.png)
 
+
 ### Memahami table
 Sebelum memulai menyusun query SQL dan membuat Analisa dari hasil query, hal pertama yang perlu dilakukan adalah menjadi familiar dengan tabel yang akan digunakan. Hal ini akan sangat berguna dalam menentukan kolom mana sekiranya berkaitan dengan problem yang akan dianalisa, dan proses manipulasi data apa yang sekiranya perlu dilakukan untuk kolom – kolom tersebut, karena tidak semua kolom pada tabel perlu untuk digunakan.
-* Mengecek tabel orders_1 :SELECT * FROM orders_1 limit 5;
-* Mengecek tabel orders_2 :SELECT * FROM orders_2 limit 5;
-* Mengecek tabel customer :SELECT * FROM customer limit 5;
+* Mengecek tabel orders_1 : SELECT * FROM orders_1 limit 5;
+* Mengecek tabel orders_2 : SELECT * FROM orders_2 limit 5;
+* Mengecek tabel customer : SELECT * FROM customer limit 5;
 
 Query:
 
